@@ -24,7 +24,7 @@ between benign and malware snapshots rather than learned malice.
 
 ## Repository contents
 
-- `NeuroForensics-Paper.pdf` — the 21-page manuscript, including a
+- `NeuroForensics-Paper.pdf` — the 24-page manuscript, including a
   related-work comparison table contrasting prior memory-based malware
   detection studies with this leakage-free audit.
 - `figures/` — the 12 figures used in the manuscript.
