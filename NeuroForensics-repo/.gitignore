@@ -1,0 +1,15 @@
+# Datasets are never committed (see DATA.md)
+*.csv
+data/
+datasets/
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+
+# Secrets and local config
+.env
+*.key
+credentials*.json

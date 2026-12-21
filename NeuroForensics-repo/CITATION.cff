@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please contact the corresponding author before citing this work; the manuscript is in preparation."
+title: "NeuroForensics and the 100% Illusion: Machine Learning, Deep Learning, and Environment Bias in Memory-Based Malware Detection"
+type: software
+authors:
+  - family-names: "Ha Mim"
+    given-names: "Md. Abdul Mohaimin"
+    orcid: "https://orcid.org/0009-0002-6154-4004"
+    affiliation: "Southeast University, Dhaka, Bangladesh"
+  - family-names: "Hasan"
+    given-names: "Makhluk"
