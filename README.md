@@ -1,6 +1,4 @@
-# NeuroForensics and the 100% Illusion
-
-**Machine Learning, Deep Learning, and Environment Bias in Memory-Based Malware Detection**
+# The 100% Illusion: Environment Bias and Leakage-Free Evaluation of Machine Learning and Deep Learning Models for Memory-Based Malware Detection
 
 Memory-based malware detectors routinely report 99–100% accuracy on public
 volatile-memory benchmarks. This project audits that claim. Under a
