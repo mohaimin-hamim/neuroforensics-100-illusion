@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please contact the corresponding author before citing this work; the manuscript is in preparation."
-title: "NeuroForensics and the 100% Illusion: Machine Learning, Deep Learning, and Environment Bias in Memory-Based Malware Detection"
+title: "The 100% Illusion: Environment Bias and Leakage-Free Evaluation of Machine Learning and Deep Learning Models for Memory-Based Malware Detection"
 type: software
 authors:
   - family-names: "Ha Mim"
